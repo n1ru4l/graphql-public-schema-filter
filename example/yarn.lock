@@ -202,7 +202,7 @@
   dependencies:
     "@types/node" "*"
 
-"@types/content-disposition@*":
+"@types/content-disposition@<3":
   version "0.5.9"
   resolved "https://registry.yarnpkg.com/@types/content-disposition/-/content-disposition-0.5.9.tgz#00ca14939432869de829a4ccf6fd380fa9181750"
   integrity sha512-8uYXI3Gw35MhiVYhG3s295oihrxRyytcRHjSjqnqZVDDy/xcGBRny7+Xj1Wgfhv5QzRtN2hB2dVRBUX9XW3UcQ==
@@ -258,13 +258,13 @@
   dependencies:
     "@types/koa" "*"
 
-"@types/koa@*", "@types/koa@2.15.0":
-  version "2.15.0"
-  resolved "https://registry.yarnpkg.com/@types/koa/-/koa-2.15.0.tgz#eca43d76f527c803b491731f95df575636e7b6f2"
-  integrity sha512-7QFsywoE5URbuVnG3loe03QXuGajrnotr3gQkXcEBShORai23MePfFYdhz90FEtBBpkyIYQbVD+evKtloCgX3g==
+"@types/koa@*", "@types/koa@2.15.3":
+  version "2.15.3"
+  resolved "https://registry.yarnpkg.com/@types/koa/-/koa-2.15.3.tgz#9af19ae890901b6060941bf4aa3c1ef8238e98fe"
+  integrity sha512-/jfShZtn16fqfqsH/UH8Cjni8hIDimIWpr+U7RKlseFym2LEr9u2eGtL//q9JCyhNdrbmWV+nfn6F/xFPhljZw==
   dependencies:
     "@types/accepts" "*"
-    "@types/content-disposition" "*"
+    "@types/content-disposition" "<3"
     "@types/cookies" "*"
     "@types/http-assert" "*"
     "@types/http-errors" "*"
