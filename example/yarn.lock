@@ -202,11 +202,6 @@
   dependencies:
     "@types/node" "*"
 
-"@types/content-disposition@*":
-  version "0.5.9"
-  resolved "https://registry.yarnpkg.com/@types/content-disposition/-/content-disposition-0.5.9.tgz#00ca14939432869de829a4ccf6fd380fa9181750"
-  integrity sha512-8uYXI3Gw35MhiVYhG3s295oihrxRyytcRHjSjqnqZVDDy/xcGBRny7+Xj1Wgfhv5QzRtN2hB2dVRBUX9XW3UcQ==
-
 "@types/cookies@*":
   version "0.9.2"
   resolved "https://registry.yarnpkg.com/@types/cookies/-/cookies-0.9.2.tgz#ccdf86d782f2dea34531dd32733a25be48177cd4"
@@ -258,13 +253,12 @@
   dependencies:
     "@types/koa" "*"
 
-"@types/koa@*", "@types/koa@2.15.0":
-  version "2.15.0"
-  resolved "https://registry.yarnpkg.com/@types/koa/-/koa-2.15.0.tgz#eca43d76f527c803b491731f95df575636e7b6f2"
-  integrity sha512-7QFsywoE5URbuVnG3loe03QXuGajrnotr3gQkXcEBShORai23MePfFYdhz90FEtBBpkyIYQbVD+evKtloCgX3g==
+"@types/koa@*", "@types/koa@2.15.4":
+  version "2.15.4"
+  resolved "https://registry.yarnpkg.com/@types/koa/-/koa-2.15.4.tgz#c48281dfab6bdc1ae4ed278e82b1a78d6e7015fe"
+  integrity sha512-WnEXJo9r+x6QBfF2L9moNyYosTgcc6+aA2J1ErVQenlca4aUO7rCsolpzWXdXQD3zLm04K2f8xM4NxQ++rLv7A==
   dependencies:
     "@types/accepts" "*"
-    "@types/content-disposition" "*"
     "@types/cookies" "*"
     "@types/http-assert" "*"
     "@types/http-errors" "*"
